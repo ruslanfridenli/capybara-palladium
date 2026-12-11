@@ -67,3 +67,4 @@
 - patch 33 — capybara palladium — pixel forge
 - patch 34 — capybara palladium — pixel forge
 - patch 35 — capybara palladium — pixel forge
+- patch 36 — capybara palladium — pixel forge
