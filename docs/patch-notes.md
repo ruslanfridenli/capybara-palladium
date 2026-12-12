@@ -145,3 +145,4 @@
 - patch 49 — capybara palladium — pixel forge
 - patch 50 — capybara palladium — pixel forge
 - patch 51 — capybara palladium — pixel forge
+- patch 60 — capybara palladium — pixel forge
